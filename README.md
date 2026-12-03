@@ -1,5 +1,9 @@
 # Patitas
 
+**[Demo pública · Patitas Gatunas](https://patitas-gatunas-demo.fairyblueberry8.chatgpt.site/)**
+
+Abrí la demo desde el navegador para ver la experiencia de adopción.
+
 Patitas es una tienda demo de productos para perros y gatos. El catálogo presenta productos ilustrativos con precios de ejemplo en pesos argentinos.
 
 ## Qué podés probar
