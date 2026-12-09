@@ -19,6 +19,6 @@
   "homepage": "https://github.com/Ianwisch/patitas-adopcion#readme",
   "private": true,
   "devDependencies": {
-    "@playwright/test": "1.65.1"
+    "@playwright/test": "1.65.2"
   }
 }
